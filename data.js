@@ -429061,7 +429061,7 @@ window.SETTLEMENTS = [
         "url": "https://www.featherstonefcasettlement.com/wp-content/uploads/2026/05/Featherstone-v-FCA_Settlement_Long-Form-Notice_FNL.pdf"
       }
     ],
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -429106,7 +429106,7 @@ window.SETTLEMENTS = [
         "url": "https://www.creditexterminatorsclassaction.com/request-document/6e84d5d6d9aab01753cb953496449b2b"
       }
     ],
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -429138,7 +429138,7 @@ window.SETTLEMENTS = [
     "claim_deadline": "2025-07-28",
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -429170,7 +429170,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": "http://SchnucksTaxSettlement.com",
     "documents": [],
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -429202,7 +429202,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -429234,7 +429234,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -429266,7 +429266,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -429315,7 +429315,7 @@ window.SETTLEMENTS = [
         "url": "https://www.americanlegal.com/request-document/acfa004671de4d58bd543d8a192fdc2b"
       }
     ],
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -429364,7 +429364,7 @@ window.SETTLEMENTS = [
         "url": "https://www.cptgroupcaseinfo.com/images/CPT-Logo32_1CPT-Logo32.png"
       }
     ],
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -429396,7 +429396,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -429428,7 +429428,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -429460,7 +429460,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -429492,7 +429492,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -429524,7 +429524,7 @@ window.SETTLEMENTS = [
     "claim_deadline": "2026-09-28",
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -429556,7 +429556,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -429588,7 +429588,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -429620,7 +429620,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -429652,7 +429652,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -429684,7 +429684,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -429716,7 +429716,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": "https://washingtonforeclosuresettlement.com/documents",
     "documents": [],
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -429748,7 +429748,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -429780,7 +429780,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -429812,7 +429812,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -429849,7 +429849,7 @@ window.SETTLEMENTS = [
         "url": "https://safefleetdatasettlement.com/documents/"
       }
     ],
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -429881,7 +429881,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -429913,7 +429913,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -429945,7 +429945,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -429977,7 +429977,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -430009,7 +430009,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -430041,7 +430041,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -430073,7 +430073,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -430105,7 +430105,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -430137,7 +430137,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -430169,7 +430169,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -430201,7 +430201,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -430233,7 +430233,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -430265,7 +430265,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -430297,7 +430297,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -430329,7 +430329,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -430361,7 +430361,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -430393,7 +430393,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -430425,7 +430425,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -430457,7 +430457,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -430489,7 +430489,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -430521,7 +430521,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -430553,7 +430553,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -430585,7 +430585,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -430617,7 +430617,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -430649,7 +430649,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -430681,7 +430681,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -430713,7 +430713,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -430745,7 +430745,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -430777,7 +430777,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -430809,7 +430809,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -430841,7 +430841,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -430873,7 +430873,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -430905,7 +430905,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -430937,7 +430937,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -430969,7 +430969,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -431001,7 +431001,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -431033,7 +431033,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -431065,7 +431065,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -431097,7 +431097,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -431129,7 +431129,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -431161,7 +431161,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -431193,7 +431193,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -431225,7 +431225,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -431257,7 +431257,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -431289,7 +431289,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -431321,7 +431321,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -431353,7 +431353,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -431385,7 +431385,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -431417,7 +431417,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -431449,7 +431449,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -431481,7 +431481,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -431513,7 +431513,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -431545,7 +431545,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -431577,7 +431577,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -431609,7 +431609,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -431641,7 +431641,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -431673,7 +431673,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -431705,7 +431705,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -431737,7 +431737,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -431769,7 +431769,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -431801,7 +431801,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -431833,7 +431833,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -431865,7 +431865,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -431897,7 +431897,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -431929,7 +431929,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -431961,7 +431961,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -431993,7 +431993,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -432025,7 +432025,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -432057,7 +432057,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -432089,7 +432089,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -432121,7 +432121,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -432153,7 +432153,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -432185,7 +432185,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -432217,7 +432217,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -432249,7 +432249,7 @@ window.SETTLEMENTS = [
     "claim_deadline": "2026-10-01",
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -432281,7 +432281,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -432313,7 +432313,7 @@ window.SETTLEMENTS = [
     "claim_deadline": "2026-10-01",
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -432345,7 +432345,7 @@ window.SETTLEMENTS = [
     "claim_deadline": "2026-10-01",
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -432377,7 +432377,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -432409,7 +432409,7 @@ window.SETTLEMENTS = [
     "claim_deadline": "2026-09-28",
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -432441,7 +432441,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -432473,7 +432473,7 @@ window.SETTLEMENTS = [
     "claim_deadline": "2026-10-01",
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -432505,7 +432505,7 @@ window.SETTLEMENTS = [
     "claim_deadline": "2026-10-01",
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -432537,7 +432537,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -432569,7 +432569,7 @@ window.SETTLEMENTS = [
     "claim_deadline": "2026-10-01",
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -432601,7 +432601,7 @@ window.SETTLEMENTS = [
     "claim_deadline": "2026-10-01",
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -432633,7 +432633,7 @@ window.SETTLEMENTS = [
     "claim_deadline": "2026-10-01",
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -432665,7 +432665,7 @@ window.SETTLEMENTS = [
     "claim_deadline": "2026-09-28",
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -432697,7 +432697,7 @@ window.SETTLEMENTS = [
     "claim_deadline": "2026-09-28",
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -432729,7 +432729,7 @@ window.SETTLEMENTS = [
     "claim_deadline": "2026-09-28",
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -432761,7 +432761,7 @@ window.SETTLEMENTS = [
     "claim_deadline": "2026-09-28",
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -432793,7 +432793,7 @@ window.SETTLEMENTS = [
     "claim_deadline": "2026-10-01",
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -432825,7 +432825,7 @@ window.SETTLEMENTS = [
     "claim_deadline": "2026-10-01",
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -432857,7 +432857,7 @@ window.SETTLEMENTS = [
     "claim_deadline": "2026-09-28",
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -432889,7 +432889,7 @@ window.SETTLEMENTS = [
     "claim_deadline": "2026-09-28",
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -432921,7 +432921,7 @@ window.SETTLEMENTS = [
     "claim_deadline": "2026-09-28",
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -432966,7 +432966,7 @@ window.SETTLEMENTS = [
         "url": "https://www.creditexterminatorsclassaction.com/request-document/6e84d5d6d9aab01753cb953496449b2b"
       }
     ],
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -433003,7 +433003,7 @@ window.SETTLEMENTS = [
         "url": "https://gosigermachinetoolssettlement.com/documents/"
       }
     ],
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -433035,7 +433035,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -433067,7 +433067,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -433099,7 +433099,7 @@ window.SETTLEMENTS = [
     "claim_deadline": "2026-09-28",
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -433131,7 +433131,7 @@ window.SETTLEMENTS = [
     "claim_deadline": "2027-03-08",
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -433163,7 +433163,7 @@ window.SETTLEMENTS = [
     "claim_deadline": "2027-03-08",
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -433195,7 +433195,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -433227,7 +433227,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -433259,7 +433259,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -433291,7 +433291,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -433323,7 +433323,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -470261,7 +470261,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -470293,7 +470293,7 @@ window.SETTLEMENTS = [
     "claim_deadline": "2027-02-10",
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -470325,7 +470325,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -507926,7 +507926,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -507958,7 +507958,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -507990,7 +507990,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -508022,7 +508022,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -508054,7 +508054,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -508086,7 +508086,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -508118,7 +508118,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -508150,7 +508150,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -508182,7 +508182,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -508214,7 +508214,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -508246,7 +508246,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -508278,7 +508278,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -508310,7 +508310,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -508342,7 +508342,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -508374,7 +508374,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -508406,7 +508406,7 @@ window.SETTLEMENTS = [
     "claim_deadline": "2026-11-28",
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -508438,7 +508438,7 @@ window.SETTLEMENTS = [
     "claim_deadline": "2026-11-28",
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -508470,7 +508470,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -508502,7 +508502,7 @@ window.SETTLEMENTS = [
     "claim_deadline": "2026-12-01",
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -508534,7 +508534,7 @@ window.SETTLEMENTS = [
     "claim_deadline": "2026-12-01",
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -508566,7 +508566,7 @@ window.SETTLEMENTS = [
     "claim_deadline": "2026-12-01",
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -508598,7 +508598,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -508630,7 +508630,7 @@ window.SETTLEMENTS = [
     "claim_deadline": "2026-12-01",
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -508662,7 +508662,7 @@ window.SETTLEMENTS = [
     "claim_deadline": "2026-12-01",
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -508694,7 +508694,7 @@ window.SETTLEMENTS = [
     "claim_deadline": "2026-11-28",
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -508726,7 +508726,7 @@ window.SETTLEMENTS = [
     "claim_deadline": "2026-12-01",
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -508758,7 +508758,7 @@ window.SETTLEMENTS = [
     "claim_deadline": "2026-12-01",
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -508790,7 +508790,7 @@ window.SETTLEMENTS = [
     "claim_deadline": "2026-12-01",
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -508822,7 +508822,7 @@ window.SETTLEMENTS = [
     "claim_deadline": "2026-12-01",
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -508854,7 +508854,7 @@ window.SETTLEMENTS = [
     "claim_deadline": "2026-12-01",
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -508886,7 +508886,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -508918,7 +508918,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -508950,7 +508950,7 @@ window.SETTLEMENTS = [
     "claim_deadline": "2027-03-19",
     "official_url": "https://www.7tabzsettlement.com/claims_filing.html",
     "documents": [],
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -508982,7 +508982,7 @@ window.SETTLEMENTS = [
     "claim_deadline": "2027-02-08",
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -509019,7 +509019,7 @@ window.SETTLEMENTS = [
         "url": "https://cgvppaclassactionsettlement.com/documents/"
       }
     ],
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -509051,7 +509051,7 @@ window.SETTLEMENTS = [
     "claim_deadline": "2027-01-20",
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -509083,7 +509083,7 @@ window.SETTLEMENTS = [
     "claim_deadline": "2027-01-24",
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -509115,7 +509115,7 @@ window.SETTLEMENTS = [
     "claim_deadline": "2027-01-26",
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -509147,7 +509147,7 @@ window.SETTLEMENTS = [
     "claim_deadline": "2027-02-11",
     "official_url": "https://paxonenergysettlement.com/faq",
     "documents": [],
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -509200,7 +509200,7 @@ window.SETTLEMENTS = [
         "url": "https://www.americanlegal.com/request-document/aa32f5e162cc28483427ba5de4de527f"
       }
     ],
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -509237,7 +509237,7 @@ window.SETTLEMENTS = [
         "url": "https://quatrrodatasettlement.com/documents/"
       }
     ],
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -509269,7 +509269,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -509301,7 +509301,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -509333,7 +509333,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -509365,7 +509365,7 @@ window.SETTLEMENTS = [
     "claim_deadline": "2026-12-28",
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -509397,7 +509397,7 @@ window.SETTLEMENTS = [
     "claim_deadline": "2027-02-01",
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -509429,7 +509429,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -509486,7 +509486,7 @@ window.SETTLEMENTS = [
         "url": "https://datasettlementaccesssports.com/important-documents"
       }
     ],
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -509518,7 +509518,7 @@ window.SETTLEMENTS = [
     "claim_deadline": "2027-02-04",
     "official_url": "https://gccontractortcpasettlement.com/",
     "documents": [],
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -509550,7 +509550,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -509603,7 +509603,7 @@ window.SETTLEMENTS = [
         "url": "https://www.americanlegal.com/request-document/aa32f5e162cc28483427ba5de4de527f"
       }
     ],
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -509640,7 +509640,7 @@ window.SETTLEMENTS = [
         "url": "https://millcreekdatasettlement.com/documents/"
       }
     ],
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -509689,7 +509689,7 @@ window.SETTLEMENTS = [
         "url": "https://www.avondalesettlement.com/Content/Docs/Long Form Notice and Opt Out Form.pdf"
       }
     ],
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -509730,7 +509730,7 @@ window.SETTLEMENTS = [
         "url": "https://abdatacaadstorage1.blob.core.windows.net/privacy/PrivacyPolicy.pdf"
       }
     ],
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -509762,7 +509762,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -509803,7 +509803,7 @@ window.SETTLEMENTS = [
         "url": "https://abdatacaadstorage1.blob.core.windows.net/privacy/PrivacyPolicy.pdf"
       }
     ],
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -509835,7 +509835,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": "https://providencespinesettlement.com/",
     "documents": [],
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -509867,7 +509867,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": "https://nmuimclasssettlement.com/",
     "documents": [],
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -509899,7 +509899,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": "https://multicarespinesettlement.com/",
     "documents": [],
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -509931,7 +509931,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -509968,7 +509968,7 @@ window.SETTLEMENTS = [
         "url": "https://ccsfsettlement.com/documents/"
       }
     ],
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -510000,7 +510000,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -510032,7 +510032,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -510064,7 +510064,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -510096,7 +510096,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -510128,7 +510128,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -510160,7 +510160,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -510192,7 +510192,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -510224,7 +510224,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -510256,7 +510256,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -510288,7 +510288,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -510320,7 +510320,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -510352,7 +510352,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -510384,7 +510384,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -510416,7 +510416,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -510448,7 +510448,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -510480,7 +510480,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -510512,7 +510512,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -510544,7 +510544,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -510576,7 +510576,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -510608,7 +510608,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -510661,7 +510661,7 @@ window.SETTLEMENTS = [
         "url": "https://www.returnsettlement.com/important-documents"
       }
     ],
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -510718,7 +510718,7 @@ window.SETTLEMENTS = [
         "url": "https://datasettlementecsi.com/important-documents"
       }
     ],
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -510750,7 +510750,7 @@ window.SETTLEMENTS = [
     "claim_deadline": "2026-12-28",
     "official_url": "https://www.goodrxprivacysettlement.com/",
     "documents": [],
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -510807,7 +510807,7 @@ window.SETTLEMENTS = [
         "url": "https://www.deererepairsettlement.com/important-documents"
       }
     ],
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -510839,7 +510839,7 @@ window.SETTLEMENTS = [
     "claim_deadline": "2026-12-07",
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -510896,7 +510896,7 @@ window.SETTLEMENTS = [
         "url": "https://www.cobranoticeclassaction.com/request-document/a1b86bec0aa0480ad7dda7d722c73ed3"
       }
     ],
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -510928,7 +510928,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -510960,7 +510960,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -510992,7 +510992,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -511024,7 +511024,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -511056,7 +511056,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -511088,7 +511088,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -511120,7 +511120,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -511152,7 +511152,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -511184,7 +511184,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -511216,7 +511216,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -511248,7 +511248,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -511280,7 +511280,7 @@ window.SETTLEMENTS = [
     "claim_deadline": null,
     "official_url": null,
     "documents": null,
-    "links_checked": "2026-12-02",
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   },
@@ -561930,356 +561930,6 @@ window.SETTLEMENTS = [
     "dead_reason": null
   },
   {
-    "id": "openclassactions-lvgp-2023-las-vegas-grand-prix-ticket-settlement",
-    "case_name": "$3M Las Vegas Grand Prix F1 Ticket Settlement",
-    "short_name": "$3M Las Vegas Grand Prix F1 Ticket Settlement",
-    "defendant": "Las Vegas Grand Prix F1 Ticket",
-    "amount": 3000000,
-    "category": "Consumer Protection",
-    "record_type": "Settlement",
-    "year": 2026,
-    "status": "Settlement",
-    "court": null,
-    "court_full": null,
-    "judge": null,
-    "case_number": null,
-    "class_size": null,
-    "fee_award": null,
-    "counsel": null,
-    "description": "The $3M settlement for day-one ticket holders at the 2023 F1 Las Vegas Grand Prix got final approval Nov. 13, 2026. Payments are estimated at $68.28 or $120.94 a ticket.",
-    "source": "OpenClassActions",
-    "source_url": "https://openclassactions.com/settlements/lvgp-2023-las-vegas-grand-prix-ticket-settlement.php",
-    "date_added": "2027-01-01",
-    "enriched_at": "2027-01-01",
-    "amount_src": "page",
-    "enrich_ver": "4",
-    "dead": null,
-    "claim_deadline": "2026-08-27",
-    "official_url": "https://www.lvgp2023ticketsettlement.com/",
-    "documents": [
-      {
-        "label": "Long Form Notice",
-        "url": "https://www.lvgp2023ticketsettlement.com/pdf/LONG-FORM-NOTICE.pdf"
-      }
-    ],
-    "links_checked": "2027-01-01",
-    "official_url_dead": null,
-    "dead_reason": null
-  },
-  {
-    "id": "openclassactions-wyssta-delta-dental-website-tracking-class-action-settl",
-    "case_name": "Delta Dental Website Tracking Settlement 2026 — $16.50",
-    "short_name": "Delta Dental Website Tracking Settlement 2026 — $16.50",
-    "defendant": "Delta Dental Website Tracking",
-    "amount": null,
-    "category": "Privacy",
-    "record_type": "Settlement",
-    "year": 2026,
-    "status": "Settlement",
-    "court": null,
-    "court_full": null,
-    "judge": null,
-    "case_number": null,
-    "class_size": null,
-    "fee_award": null,
-    "counsel": null,
-    "description": "Held an account at my.deltadentalcoversme.com between Jan 23, 2021 and Jan 23, 2025? Claim up to $16.50 in the Wyssta tracking settlement by August 20, 2026.",
-    "source": "OpenClassActions",
-    "source_url": "https://openclassactions.com/settlements/wyssta-delta-dental-website-tracking-class-action-settlement.php",
-    "date_added": "2027-01-01",
-    "enriched_at": "2027-01-01",
-    "amount_src": null,
-    "enrich_ver": "4",
-    "dead": null,
-    "claim_deadline": "2026-08-20",
-    "official_url": null,
-    "documents": null,
-    "links_checked": "2027-01-01",
-    "official_url_dead": null,
-    "dead_reason": null
-  },
-  {
-    "id": "openclassactions-criterion-channel-privacy-settlement",
-    "case_name": "$4.5M Criterion Channel Privacy Settlement",
-    "short_name": "$4.5M Criterion Channel Privacy Settlement",
-    "defendant": "Criterion Channel Privacy",
-    "amount": 4500000,
-    "category": "Privacy",
-    "record_type": "Settlement",
-    "year": 2026,
-    "status": "Settlement",
-    "court": null,
-    "court_full": null,
-    "judge": null,
-    "case_number": null,
-    "class_size": null,
-    "fee_award": null,
-    "counsel": null,
-    "description": "Payments for approved claims were issued January 27, 2026. Settlement checks remain negotiable for 180 days and are scheduled to become void after July 27, 2026.",
-    "source": "OpenClassActions",
-    "source_url": "https://openclassactions.com/settlements/criterion-channel-privacy-settlement.php",
-    "date_added": "2027-01-01",
-    "enriched_at": "2027-01-01",
-    "amount_src": "page",
-    "enrich_ver": "4",
-    "dead": null,
-    "claim_deadline": "2026-12-27",
-    "official_url": null,
-    "documents": null,
-    "links_checked": "2027-01-01",
-    "official_url_dead": null,
-    "dead_reason": null
-  },
-  {
-    "id": "openclassactions-dr-dennis-gross-collagen-skincare-products-class-action",
-    "case_name": "$9.2M Dr. Dennis Gross C+Collagen Settlement",
-    "short_name": "$9.2M Dr. Dennis Gross C+Collagen Settlement",
-    "defendant": "Dr. Dennis Gross C+Collagen",
-    "amount": 9200000,
-    "category": "Consumer Protection",
-    "record_type": "Settlement",
-    "year": 2024,
-    "status": "Settlement",
-    "court": null,
-    "court_full": null,
-    "judge": null,
-    "case_number": null,
-    "class_size": null,
-    "fee_award": null,
-    "counsel": null,
-    "description": "The court granted final approval on October 31, 2024. Distribution to timely valid claims began December 31, 2024.",
-    "source": "OpenClassActions",
-    "source_url": "https://openclassactions.com/settlements/dr-dennis-gross-collagen-skincare-products-class-action-settlement.php",
-    "date_added": "2027-01-01",
-    "enriched_at": "2027-01-01",
-    "amount_src": "page",
-    "enrich_ver": "4",
-    "dead": null,
-    "claim_deadline": "2026-07-27",
-    "official_url": null,
-    "documents": null,
-    "links_checked": "2027-01-01",
-    "official_url_dead": null,
-    "dead_reason": null
-  },
-  {
-    "id": "openclassactions-stanley-steemer-data-breach-class-action-settlement",
-    "case_name": "$700K Stanley Steemer Data Breach Settlement Payments Issued",
-    "short_name": "$700K Stanley Steemer Data Breach Settlement Payments Issued",
-    "defendant": "$700K Stanley Steemer Data Breach",
-    "amount": 700000,
-    "category": "Data Breach",
-    "record_type": "Settlement",
-    "year": 2025,
-    "status": "Settlement",
-    "court": null,
-    "court_full": null,
-    "judge": null,
-    "case_number": null,
-    "class_size": null,
-    "fee_award": null,
-    "counsel": null,
-    "description": "The Stanley Steemer data breach settlement received final approval in May 2025, and the administrator confirms payments were issued to class members with valid claims.",
-    "source": "OpenClassActions",
-    "source_url": "https://openclassactions.com/settlements/stanley-steemer-data-breach-class-action-settlement.php",
-    "date_added": "2027-01-01",
-    "enriched_at": "2027-01-01",
-    "amount_src": "page",
-    "enrich_ver": "4",
-    "dead": null,
-    "claim_deadline": null,
-    "official_url": "https://www.stanleysteemersettlement.com/",
-    "documents": [],
-    "links_checked": "2027-01-01",
-    "official_url_dead": null,
-    "dead_reason": null
-  },
-  {
-    "id": "classactionbuddy-acv-auctions-job-applicant-class-action-settlement",
-    "case_name": "ACV Auctions 2.7M Job Applicant Settlement (Closed)",
-    "short_name": "ACV Auctions 2.7M Job Applicant Settlement (Closed)",
-    "defendant": "ACV Auctions 2.7M Job Applicant",
-    "amount": 2700000,
-    "category": "Consumer Protection",
-    "record_type": "Settlement",
-    "year": 2026,
-    "status": "Settlement",
-    "court": null,
-    "court_full": null,
-    "judge": null,
-    "case_number": null,
-    "class_size": null,
-    "fee_award": null,
-    "counsel": null,
-    "description": "The ACV Auctions $2.7M Job Applicant Class Action Settlement is closed — the claim deadline has passed and claims are no longer accepted. Kept as a record.",
-    "source": "ClassActionBuddy",
-    "source_url": "https://classactionbuddy.com/settlements/acv-auctions-27m-job-applicant-class-action-settlement/",
-    "date_added": "2027-01-01",
-    "enriched_at": "2027-01-01",
-    "amount_src": "page",
-    "enrich_ver": "4",
-    "dead": null,
-    "claim_deadline": "2027-02-08",
-    "official_url": null,
-    "documents": [],
-    "links_checked": "2027-01-01",
-    "official_url_dead": "https://www.epoasettlementacvact.com",
-    "dead_reason": null
-  },
-  {
-    "id": "classactionbuddy-traeger-wood-pellet-false-advertising-settlement",
-    "case_name": "Traeger Wood Pellet 1.5M False Advertising Settlement (Closed)",
-    "short_name": "Traeger Wood Pellet 1.5M False Advertising Settlement (Closed)",
-    "defendant": "Traeger Wood Pellet 1.5M False Advertising",
-    "amount": 1500000,
-    "category": "Consumer Protection",
-    "record_type": "Settlement",
-    "year": 2025,
-    "status": "Settlement",
-    "court": null,
-    "court_full": null,
-    "judge": null,
-    "case_number": null,
-    "class_size": null,
-    "fee_award": null,
-    "counsel": null,
-    "description": "The Traeger Wood Pellet $1.5M False Advertising Settlement is closed — the claim deadline has passed and claims are no longer accepted. Kept here as a record.",
-    "source": "ClassActionBuddy",
-    "source_url": "https://classactionbuddy.com/settlements/traeger-wood-pellet-15m-false-advertising-settlement/",
-    "date_added": "2027-01-01",
-    "enriched_at": "2027-01-01",
-    "amount_src": "page",
-    "enrich_ver": "4",
-    "dead": null,
-    "claim_deadline": "2027-03-26",
-    "official_url": null,
-    "documents": [],
-    "links_checked": "2027-01-01",
-    "official_url_dead": "https://www.traegerwoodpelletsettlement.com",
-    "dead_reason": null
-  },
-  {
-    "id": "dapeer-vesync-levoit-air-purifier-hepa-settlement",
-    "case_name": "Levoit Air Purifier Settlement: $15M, $10 Per Claim",
-    "short_name": "Levoit Air Purifier Settlement: $15M, $10 Per Claim",
-    "defendant": "Levoit Air Purifier",
-    "amount": 15000000,
-    "category": "Consumer Protection",
-    "record_type": "Settlement",
-    "year": null,
-    "status": "Settlement",
-    "court": null,
-    "court_full": null,
-    "judge": null,
-    "case_number": null,
-    "class_size": null,
-    "fee_award": null,
-    "counsel": null,
-    "description": "Vesync",
-    "source": "Dapeer Law",
-    "source_url": "https://www.dapeer.com/open-settlements/vesync-levoit-air-purifier-hepa-settlement",
-    "date_added": "2027-01-01",
-    "enriched_at": "2027-01-01",
-    "amount_src": "page",
-    "enrich_ver": "4",
-    "dead": null,
-    "claim_deadline": null,
-    "official_url": null,
-    "documents": null,
-    "links_checked": "2027-01-01",
-    "official_url_dead": null,
-    "dead_reason": null
-  },
-  {
-    "id": "injuryclaims-navy-federal-credit-union-efta-settlement",
-    "case_name": "Navy Federal Credit Union EFTA Settlement | $1.7M Class Action",
-    "short_name": "Navy Federal Credit Union EFTA Settlement | $1.7M Class Action",
-    "defendant": "Navy Federal Credit Union EFTA",
-    "amount": 1700000,
-    "category": "Consumer Protection",
-    "record_type": "Settlement",
-    "year": 2025,
-    "status": "Settlement",
-    "court": null,
-    "court_full": null,
-    "judge": null,
-    "case_number": null,
-    "class_size": null,
-    "fee_award": null,
-    "counsel": null,
-    "description": "Navy Federal Credit Union agreed to a $1.7 million settlement over denied unauthorized transfer claims. Affected members can file a claim by Dec. 18, 2025.",
-    "source": "InjuryClaims",
-    "source_url": "https://injuryclaims.com/class-action-lawsuits/other/navy-federal-credit-union-efta-settlement",
-    "date_added": "2027-01-01",
-    "enriched_at": "2027-01-01",
-    "amount_src": "page",
-    "enrich_ver": "4",
-    "dead": null,
-    "claim_deadline": null,
-    "official_url": null,
-    "documents": null,
-    "links_checked": "2027-01-01",
-    "official_url_dead": null,
-    "dead_reason": null
-  },
-  {
-    "id": "injuryclaims-generac-pwrcell-solar-systems-settlement",
-    "case_name": "$15M Generac PWRcell Settlement – File a Claim",
-    "short_name": "$15M Generac PWRcell Settlement – File a Claim",
-    "defendant": "Generac PWRcell",
-    "amount": 15000000,
-    "category": "Product Liability",
-    "record_type": "Settlement",
-    "year": 2026,
-    "status": "Settlement",
-    "court": null,
-    "court_full": null,
-    "judge": null,
-    "case_number": null,
-    "class_size": null,
-    "fee_award": null,
-    "counsel": null,
-    "description": "Generac agreed to a $15M settlement over defective SnapRS devices in PWRcell solar systems. File a claim by Aug. 24, 2026 if you own or use a PWRcell system.",
-    "source": "InjuryClaims",
-    "source_url": "https://injuryclaims.com/class-action-lawsuits/class-action-defective-products/generac-pwrcell-solar-systems-settlement",
-    "date_added": "2027-01-01",
-    "enriched_at": "2027-01-01",
-    "amount_src": "page",
-    "enrich_ver": "4",
-    "dead": null,
-    "claim_deadline": "2026-08-24",
-    "official_url": "http://GeneracSnapSettlement.com",
-    "documents": [
-      {
-        "label": "Class Notice (Long Form)",
-        "url": "https://www.generacsnapsettlement.com/wp-content/uploads/2026/01/Long-Form-Notice-Final-5.11.2026.pdf"
-      },
-      {
-        "label": "Class Notice (Short Form)",
-        "url": "https://www.generacsnapsettlement.com/wp-content/uploads/2026/01/Short-Form-Notice-Final-5.11.2026.pdf"
-      },
-      {
-        "label": "Explanation of SnapRS Related PWRcell Error Codes and Recommended Acti",
-        "url": "https://www.generacsnapsettlement.com/wp-content/uploads/2026/02/Explanation-of-SnapRS-Related-PWRcell-Error-Codes-And-Recommended-Actions.pdf"
-      },
-      {
-        "label": "Mail-In Claim Form",
-        "url": "https://www.generacsnapsettlement.com/wp-content/uploads/2026/01/Claim-Form-Final-5.11.2026.pdf"
-      },
-      {
-        "label": "Settlement Agreement",
-        "url": "https://www.generacsnapsettlement.com/wp-content/uploads/2026/01/Exhibit-3-Settlement-Agreement-and-Class-Notice-Documents.pdf"
-      },
-      {
-        "label": "Consolidated Class Action Complaint",
-        "url": "https://www.generacsnapsettlement.com/wp-content/uploads/2026/02/US_DIS_WIED_2_23md3078_d40483783e15939_COMPLAINT_Consolidated_Class_Action_Complaint_with.pdf"
-      }
-    ],
-    "links_checked": "2027-01-01",
-    "official_url_dead": null,
-    "dead_reason": null
-  },
-  {
     "id": "injuryclaims-las-vegas-grand-prix-tickets-settlement",
     "case_name": "$3.04M Las Vegas Grand Prix Settlement – Claim Now",
     "short_name": "$3.04M Las Vegas Grand Prix Settlement – Claim Now",
@@ -562312,63 +561962,10 @@ window.SETTLEMENTS = [
     "dead_reason": null
   },
   {
-    "id": "injuryclaims-amazon-return-policy-class-action-settlement",
-    "case_name": "$309.5M Amazon Return Policy Settlement – Claim Now",
-    "short_name": "$309.5M Amazon Return Policy Settlement – Claim Now",
-    "defendant": "Amazon Return Policy",
-    "amount": 309500000,
-    "category": "Consumer Protection",
-    "record_type": "Settlement",
-    "year": 2026,
-    "status": "Settlement",
-    "court": null,
-    "court_full": null,
-    "judge": null,
-    "case_number": null,
-    "class_size": null,
-    "fee_award": null,
-    "counsel": null,
-    "description": "Amazon agreed to a $309.5M settlement over refund failures. File a claim by Dec. 1, 2026 if you had a return or refund issue between 2017–2026.",
-    "source": "InjuryClaims",
-    "source_url": "https://injuryclaims.com/class-action-lawsuits/class-action-consumer-product/amazon-return-policy-class-action-settlement",
-    "date_added": "2027-01-01",
-    "enriched_at": "2027-01-01",
-    "amount_src": "page",
-    "enrich_ver": "4",
-    "dead": null,
-    "claim_deadline": null,
-    "official_url": "http://ReturnSettlement.com",
-    "documents": [
-      {
-        "label": "First Amended Consolidated Complaint - Class Action",
-        "url": "https://angeion-public.s3.us-east-1.amazonaws.com/www.returnsettlement.com/docs/First+Amended+Consolidated+Complaint+-+Class+Action.pdf"
-      },
-      {
-        "label": "Plaintiff's Motion for Preliminary Approval of Settlement and Issuance",
-        "url": "https://angeion-public.s3.amazonaws.com/www.returnsettlement.com/docs/Plaintiff&#x27;s Motion for Preliminary Approval of Settlement and Issuance of Notice.pdf"
-      },
-      {
-        "label": "Settlement Agreement",
-        "url": "https://angeion-public.s3.amazonaws.com/www.returnsettlement.com/docs/Settlement Agreement (2).pdf"
-      },
-      {
-        "label": "Order on Plaintiffs' Motion for Preliminary Approval",
-        "url": "https://angeion-public.s3.amazonaws.com/www.returnsettlement.com/docs/Order on Plaintiffs&#x27; Motion for Preliminary Approval.pdf"
-      },
-      {
-        "label": "Important Documents",
-        "url": "http://ReturnSettlement.com/important-documents"
-      }
-    ],
-    "links_checked": "2027-01-01",
-    "official_url_dead": null,
-    "dead_reason": null
-  },
-  {
-    "id": "catch-01a275ec-4468-76ee-8ceb-a3878b50bb49",
-    "case_name": "Container Store checkout kiosk accessibility",
-    "short_name": "Container Store checkout kiosk accessibility",
-    "defendant": "Container Store checkout kiosk accessibility",
+    "id": "top-amazon-return-policy-settlement-claims-still-accepted-as-par",
+    "case_name": "Amazon return policy settlement claims still accepted as parties seek deadline extension",
+    "short_name": "Amazon return policy settlement claims still accepted as parties seek deadline extension",
+    "defendant": "Amazon return policy",
     "amount": null,
     "category": "Consumer Protection",
     "record_type": "Settlement",
@@ -562381,18 +561978,568 @@ window.SETTLEMENTS = [
     "class_size": null,
     "fee_award": null,
     "counsel": null,
-    "description": "View details about this class action settlement.",
-    "source": "Catch",
-    "source_url": "https://www.choosecatch.com/settlements/01a275ec-4468-76ee-8ceb-a3878b50bb49",
-    "date_added": "2027-01-01",
-    "enriched_at": "2027-01-01",
+    "description": "The original Dec.",
+    "source": "Top Class Actions",
+    "source_url": "https://topclassactions.com/lawsuit-settlements/lawsuit-news/amazon-return-policy-settlement-claims-still-accepted-as-parties-seek-deadline-extension/",
+    "date_added": "2027-01-02",
+    "enriched_at": "2027-01-02",
     "amount_src": null,
+    "enrich_ver": "4",
+    "dead": null,
+    "claim_deadline": null,
+    "official_url": null,
+    "documents": null,
+    "links_checked": "2027-01-02",
+    "official_url_dead": null,
+    "dead_reason": null
+  },
+  {
+    "id": "openclassactions-interactive-brokers-au10tix-data-breach-2026",
+    "case_name": "Interactive Brokers Data Breach: AU10TIX Notice",
+    "short_name": "Interactive Brokers Data Breach: AU10TIX Notice",
+    "defendant": "Interactive Brokers Data Breach: AU10TIX Notice",
+    "amount": null,
+    "category": "Data Breach",
+    "record_type": "News & Guides",
+    "year": 2026,
+    "status": "News",
+    "court": null,
+    "court_full": null,
+    "judge": null,
+    "case_number": null,
+    "class_size": null,
+    "fee_award": null,
+    "counsel": null,
+    "description": "Interactive Brokers is sending breach notices dated December 31, 2026 over an incident at AU10TIX, its ID check vendor. Free credit monitoring is offered.",
+    "source": "OpenClassActions",
+    "source_url": "https://openclassactions.com/news/data-breaches/interactive-brokers-au10tix-data-breach-2026.php",
+    "date_added": "2027-01-02",
+    "enriched_at": "2027-01-02",
+    "amount_src": null,
+    "enrich_ver": "4",
+    "dead": null,
+    "claim_deadline": null,
+    "official_url": null,
+    "documents": null,
+    "links_checked": "2027-01-02",
+    "official_url_dead": null,
+    "dead_reason": null
+  },
+  {
+    "id": "openclassactions-zapier-data-breach-2026",
+    "case_name": "Zapier Data Breach: Customer Records Queried",
+    "short_name": "Zapier Data Breach: Customer Records Queried",
+    "defendant": "Zapier Data Breach: Customer Records Queried",
+    "amount": null,
+    "category": "Data Breach",
+    "record_type": "News & Guides",
+    "year": 2026,
+    "status": "News",
+    "court": null,
+    "court_full": null,
+    "judge": null,
+    "case_number": null,
+    "class_size": null,
+    "fee_award": null,
+    "counsel": null,
+    "description": "Zapier says an intruder used a staff account to query customer records and Zap settings from March 30 to July 27, 2026. Keys typed into Zaps are at risk.",
+    "source": "OpenClassActions",
+    "source_url": "https://openclassactions.com/news/data-breaches/zapier-data-breach-2026.php",
+    "date_added": "2027-01-02",
+    "enriched_at": "2027-01-02",
+    "amount_src": null,
+    "enrich_ver": "4",
+    "dead": null,
+    "claim_deadline": null,
+    "official_url": null,
+    "documents": null,
+    "links_checked": "2027-01-02",
+    "official_url_dead": null,
+    "dead_reason": null
+  },
+  {
+    "id": "openclassactions-plaud-data-breach-2026",
+    "case_name": "Plaud Data Breach: Recordings and Transcripts Accessed",
+    "short_name": "Plaud Data Breach: Recordings and Transcripts Accessed",
+    "defendant": "Plaud Data Breach: Recordings and Transcripts Accessed",
+    "amount": null,
+    "category": "Data Breach",
+    "record_type": "News & Guides",
+    "year": null,
+    "status": "News",
+    "court": null,
+    "court_full": null,
+    "judge": null,
+    "case_number": null,
+    "class_size": null,
+    "fee_award": null,
+    "counsel": null,
+    "description": "Plaud says an intruder accessed recordings, transcripts and AI summaries for some customer workspaces in its cloud storage. Affected users get 90 free days.",
+    "source": "OpenClassActions",
+    "source_url": "https://openclassactions.com/news/data-breaches/plaud-data-breach-2026.php",
+    "date_added": "2027-01-02",
+    "enriched_at": "2027-01-02",
+    "amount_src": null,
+    "enrich_ver": "4",
+    "dead": null,
+    "claim_deadline": null,
+    "official_url": null,
+    "documents": null,
+    "links_checked": "2027-01-02",
+    "official_url_dead": null,
+    "dead_reason": null
+  },
+  {
+    "id": "openclassactions-lorex-dahua-cameras-iowa-missouri-nebraska-settlement",
+    "case_name": "Lorex Camera Settlement: $60 or $15 Coupons in 3 States",
+    "short_name": "Lorex Camera Settlement: $60 or $15 Coupons in 3 States",
+    "defendant": "Lorex Camera",
+    "amount": null,
+    "category": "Consumer Protection",
+    "record_type": "News & Guides",
+    "year": 2021,
+    "status": "News",
+    "court": null,
+    "court_full": null,
+    "judge": null,
+    "case_number": null,
+    "class_size": null,
+    "fee_award": null,
+    "counsel": null,
+    "description": "Lorex will offer $60 or $15 coupons to people in Iowa, Missouri and Nebraska who bought its Dahua-made cameras since 2021. No coupon claim page is open yet.",
+    "source": "OpenClassActions",
+    "source_url": "https://openclassactions.com/news/lorex-dahua-cameras-iowa-missouri-nebraska-settlement-coupons.php",
+    "date_added": "2027-01-02",
+    "enriched_at": "2027-01-02",
+    "amount_src": null,
+    "enrich_ver": "4",
+    "dead": null,
+    "claim_deadline": null,
+    "official_url": null,
+    "documents": null,
+    "links_checked": "2027-01-02",
+    "official_url_dead": null,
+    "dead_reason": null
+  },
+  {
+    "id": "openclassactions-norfolk-southern-ohio-east-palestine-settlement",
+    "case_name": "Norfolk Southern $160M Ohio Deal: East Palestine Health Fund",
+    "short_name": "Norfolk Southern $160M Ohio Deal: East Palestine Health Fund",
+    "defendant": "Norfolk Southern  Ohio Deal: East Palestine Health Fund",
+    "amount": 160000000,
+    "category": "Consumer Protection",
+    "record_type": "News & Guides",
+    "year": null,
+    "status": "News",
+    "court": null,
+    "court_full": null,
+    "judge": null,
+    "case_number": null,
+    "class_size": null,
+    "fee_award": null,
+    "counsel": null,
+    "description": "Ohio’s $160 million agreement with Norfolk Southern sets aside at least $111 million for East Palestine health care. It needs court approval; no sign-up yet.",
+    "source": "OpenClassActions",
+    "source_url": "https://openclassactions.com/news/norfolk-southern-ohio-160-million-east-palestine-settlement-health-fund.php",
+    "date_added": "2027-01-02",
+    "enriched_at": "2027-01-02",
+    "amount_src": "page",
+    "enrich_ver": "4",
+    "dead": null,
+    "claim_deadline": null,
+    "official_url": null,
+    "documents": null,
+    "links_checked": "2027-01-02",
+    "official_url_dead": null,
+    "dead_reason": null
+  },
+  {
+    "id": "openclassactions-levoit-air-purifier-hepa-class-action-settlement",
+    "case_name": "Levoit Air Purifier HEPA Settlement — $10",
+    "short_name": "Levoit Air Purifier HEPA Settlement — $10",
+    "defendant": "Levoit Air Purifier HEPA",
+    "amount": null,
+    "category": "Consumer Protection",
+    "record_type": "Settlement",
+    "year": 2026,
+    "status": "Settlement",
+    "court": null,
+    "court_full": null,
+    "judge": null,
+    "case_number": null,
+    "class_size": null,
+    "fee_award": null,
+    "counsel": null,
+    "description": "Buyers of Levoit Core and EverestAir air purifiers and filters labeled True HEPA, HEPA or H13 from 2019 to 2023 could claim $10 by November 3, 2026.",
+    "source": "OpenClassActions",
+    "source_url": "https://openclassactions.com/settlements/false-advertising/levoit-air-purifier-hepa-class-action-settlement.php",
+    "date_added": "2027-01-02",
+    "enriched_at": "2027-01-02",
+    "amount_src": null,
+    "enrich_ver": "4",
+    "dead": null,
+    "claim_deadline": "2026-11-03",
+    "official_url": null,
+    "documents": null,
+    "links_checked": "2027-01-02",
+    "official_url_dead": null,
+    "dead_reason": null
+  },
+  {
+    "id": "openclassactions-container-store-blind-accessibility-class-action-settle",
+    "case_name": "Container Store Accessibility Settlement — $75 Per Purchase",
+    "short_name": "Container Store Accessibility Settlement — $75 Per Purchase",
+    "defendant": "Container Store Accessibility",
+    "amount": 780000,
+    "category": "Consumer Protection",
+    "record_type": "Settlement",
+    "year": 2026,
+    "status": "Settlement",
+    "court": null,
+    "court_full": null,
+    "judge": null,
+    "case_number": null,
+    "class_size": null,
+    "fee_award": null,
+    "counsel": null,
+    "description": "Legally blind shoppers at Massachusetts Container Store locations could claim $75 per qualifying purchase from a $780,000 settlement.",
+    "source": "OpenClassActions",
+    "source_url": "https://openclassactions.com/settlements/consumer-protection/container-store-blind-accessibility-class-action-settlement.php",
+    "date_added": "2027-01-02",
+    "enriched_at": "2027-01-02",
+    "amount_src": "page",
     "enrich_ver": "4",
     "dead": null,
     "claim_deadline": "2026-12-20",
     "official_url": null,
     "documents": null,
-    "links_checked": "2027-01-01",
+    "links_checked": "2027-01-02",
+    "official_url_dead": null,
+    "dead_reason": null
+  },
+  {
+    "id": "classactionbuddy-delta-dental-website-privacy-class-action-settlement",
+    "case_name": "Delta Dental 12.67M Website Privacy Settlement (Closed)",
+    "short_name": "Delta Dental 12.67M Website Privacy Settlement (Closed)",
+    "defendant": "Delta Dental 12.67M Website Privacy",
+    "amount": 12670000,
+    "category": "Privacy",
+    "record_type": "Settlement",
+    "year": null,
+    "status": "Settlement",
+    "court": null,
+    "court_full": null,
+    "judge": null,
+    "case_number": null,
+    "class_size": null,
+    "fee_award": null,
+    "counsel": null,
+    "description": "The Delta Dental $12.67M Website Privacy Class Action Settlement is closed — the claim deadline has passed and claims are no longer accepted.",
+    "source": "ClassActionBuddy",
+    "source_url": "https://classactionbuddy.com/settlements/delta-dental-1267m-website-privacy-class-action-settlement/",
+    "date_added": "2027-01-02",
+    "enriched_at": "2027-01-02",
+    "amount_src": "page",
+    "enrich_ver": "4",
+    "dead": null,
+    "claim_deadline": "2027-03-12",
+    "official_url": null,
+    "documents": null,
+    "links_checked": "2027-01-02",
+    "official_url_dead": null,
+    "dead_reason": null
+  },
+  {
+    "id": "dapeer-lvgp-2023-ticket-settlement",
+    "case_name": "2023 Las Vegas Grand Prix Ticket Settlement | FP2 Refund | $3M Fund",
+    "short_name": "2023 Las Vegas Grand Prix Ticket Settlement | FP2 Refund | $3M Fund",
+    "defendant": "2023 Las Vegas Grand Prix Ticket",
+    "amount": 3000000,
+    "category": "Consumer Protection",
+    "record_type": "Settlement",
+    "year": 2023,
+    "status": "Settlement",
+    "court": null,
+    "court_full": null,
+    "judge": null,
+    "case_number": null,
+    "class_size": null,
+    "fee_award": null,
+    "counsel": null,
+    "description": "Ticketholders ejected before the FP2 Free Practice Session at the 2023 Las Vegas Grand Prix may receive a cash payment from a $3M settlement. Most members paid automatically. Third-party ticket recipients must file by August 27, 2026.",
+    "source": "Dapeer Law",
+    "source_url": "https://www.dapeer.com/open-settlements/lvgp-2023-ticket-settlement",
+    "date_added": "2027-01-02",
+    "enriched_at": "2027-01-02",
+    "amount_src": "page",
+    "enrich_ver": "4",
+    "dead": null,
+    "claim_deadline": "2026-08-27",
+    "official_url": "https://lvgp2023ticketsettlement.com/claims_filing.html",
+    "documents": [
+      {
+        "label": "Long Form Notice",
+        "url": "https://lvgp2023ticketsettlement.com/pdf/LONG-FORM-NOTICE.pdf"
+      },
+      {
+        "label": "Long Form Notice(Espanol)",
+        "url": "https://lvgp2023ticketsettlement.com/pdf/Long_Form_Notice_Espanol.pdf"
+      },
+      {
+        "label": "Claim Form (pdf)",
+        "url": "https://lvgp2023ticketsettlement.com/pdf/CLAIM-FORM.pdf"
+      }
+    ],
+    "links_checked": "2027-01-02",
+    "official_url_dead": null,
+    "dead_reason": null
+  },
+  {
+    "id": "dapeer-acv-auctions-epoa-wage-disclosure-settlement",
+    "case_name": "ACV Auctions Wage Disclosure Settlement (2026)",
+    "short_name": "ACV Auctions Wage Disclosure Settlement (2026)",
+    "defendant": "ACV Auctions Wage Disclosure",
+    "amount": 2700000,
+    "category": "Employment",
+    "record_type": "Settlement",
+    "year": 2026,
+    "status": "Settlement",
+    "court": null,
+    "court_full": null,
+    "judge": null,
+    "case_number": null,
+    "class_size": null,
+    "fee_award": null,
+    "counsel": null,
+    "description": "ACV Auctions agreed to pay $1.77M–$2.7M over missing Washington wage disclosures. File a claim by June 29, 2026 for an estimated $1,722+ — no proof needed.",
+    "source": "Dapeer Law",
+    "source_url": "https://www.dapeer.com/open-settlements/acv-auctions-epoa-wage-disclosure-settlement",
+    "date_added": "2027-01-02",
+    "enriched_at": "2027-01-02",
+    "amount_src": "page",
+    "enrich_ver": "4",
+    "dead": null,
+    "claim_deadline": "2026-06-28",
+    "official_url": null,
+    "documents": [],
+    "links_checked": "2027-01-02",
+    "official_url_dead": "https://epoasettlementacvact.com/form/claim",
+    "dead_reason": null
+  },
+  {
+    "id": "injuryclaims-dr-dennis-gross-skincare-collagen-settlement",
+    "case_name": "Dr Dennis Gross Skincare Settlement: $9.2M",
+    "short_name": "Dr Dennis Gross Skincare Settlement: $9.2M",
+    "defendant": "Dr Dennis Gross Skincare",
+    "amount": 9200000,
+    "category": "Consumer Protection",
+    "record_type": "Settlement",
+    "year": 2024,
+    "status": "Settlement",
+    "court": null,
+    "court_full": null,
+    "judge": null,
+    "case_number": null,
+    "class_size": null,
+    "fee_award": null,
+    "counsel": null,
+    "description": "Dr Dennis Gross Skincare Collagen Class Action Settlement",
+    "source": "InjuryClaims",
+    "source_url": "https://injuryclaims.com/class-action-lawsuits/class-action-false-advertising/dr-dennis-gross-skincare-collagen-settlement",
+    "date_added": "2027-01-02",
+    "enriched_at": "2027-01-02",
+    "amount_src": "page",
+    "enrich_ver": "4",
+    "dead": null,
+    "claim_deadline": "2026-07-27",
+    "official_url": null,
+    "documents": [],
+    "links_checked": "2027-01-02",
+    "official_url_dead": "https://cpluscollagenlawsuit.pnclassaction.com/",
+    "dead_reason": null
+  },
+  {
+    "id": "injuryclaims-stanley-steemer-data-breach-class-action-lawsuit-settlement",
+    "case_name": "Stanley Steemer $700K Data Breach Settlement – Identity Theft Claims",
+    "short_name": "Stanley Steemer $700K Data Breach Settlement – Identity Theft Claims",
+    "defendant": "Stanley Steemer $700K Data Breach",
+    "amount": 700000,
+    "category": "Data Breach",
+    "record_type": "Settlement",
+    "year": 2023,
+    "status": "Settlement",
+    "court": null,
+    "court_full": null,
+    "judge": null,
+    "case_number": null,
+    "class_size": null,
+    "fee_award": null,
+    "counsel": null,
+    "description": "Stanley Steemer agrees to a $700,000 data breach settlement after a 2023 cyberattack. Learn who’s eligible for out-of-pocket loss reimbursement or a cash payout.",
+    "source": "InjuryClaims",
+    "source_url": "https://injuryclaims.com/class-action-lawsuits/class-action-privacy-data-and-tcpa/stanley-steemer-data-breach-class-action-lawsuit-settlement",
+    "date_added": "2027-01-02",
+    "enriched_at": "2027-01-02",
+    "amount_src": "page",
+    "enrich_ver": "4",
+    "dead": null,
+    "claim_deadline": null,
+    "official_url": "https://stanleysteemersettlement.com/",
+    "documents": [],
+    "links_checked": "2027-01-02",
+    "official_url_dead": null,
+    "dead_reason": null
+  },
+  {
+    "id": "injuryclaims-criterion-collection-subscription-lawsuit-settlement",
+    "case_name": "$4.5M Criterion Collection Class Action Settlement – Privacy Violations",
+    "short_name": "$4.5M Criterion Collection Class Action Settlement – Privacy Violations",
+    "defendant": "Criterion Collection",
+    "amount": 4500000,
+    "category": "Privacy",
+    "record_type": "Settlement",
+    "year": 2026,
+    "status": "Settlement",
+    "court": null,
+    "court_full": null,
+    "judge": null,
+    "case_number": null,
+    "class_size": null,
+    "fee_award": null,
+    "counsel": null,
+    "description": "Criterion Collection agrees to $4.5M settlement over sharing subscriber data. Eligible Criterion Channel users may file for cash payments.",
+    "source": "InjuryClaims",
+    "source_url": "https://injuryclaims.com/class-action-lawsuits/class-action-privacy-data-and-tcpa/criterion-collection-subscription-lawsuit-settlement",
+    "date_added": "2027-01-02",
+    "enriched_at": "2027-01-02",
+    "amount_src": "page",
+    "enrich_ver": "4",
+    "dead": null,
+    "claim_deadline": "2026-12-27",
+    "official_url": null,
+    "documents": [],
+    "links_checked": "2027-01-02",
+    "official_url_dead": "https://criterionchannelsettlement.com/",
+    "dead_reason": null
+  },
+  {
+    "id": "injuryclaims-traeger-wood-pellets-lawsuit-settlement",
+    "case_name": "$1.5M Traeger Wood Pellets Class Action Settlement – False Advertising Claims",
+    "short_name": "$1.5M Traeger Wood Pellets Class Action Settlement – False Advertising Claims",
+    "defendant": "Traeger Wood Pellets",
+    "amount": 1500000,
+    "category": "Consumer Protection",
+    "record_type": "Settlement",
+    "year": 2025,
+    "status": "Settlement",
+    "court": null,
+    "court_full": null,
+    "judge": null,
+    "case_number": null,
+    "class_size": null,
+    "fee_award": null,
+    "counsel": null,
+    "description": "Traeger agrees to $1.5M settlement over wood pellet labeling. California and Utah buyers may receive $3 coupons automatically.",
+    "source": "InjuryClaims",
+    "source_url": "https://injuryclaims.com/class-action-lawsuits/class-action-false-advertising/traeger-wood-pellets-lawsuit-settlement",
+    "date_added": "2027-01-02",
+    "enriched_at": "2027-01-02",
+    "amount_src": "page",
+    "enrich_ver": "4",
+    "dead": null,
+    "claim_deadline": "2026-07-28",
+    "official_url": null,
+    "documents": [],
+    "links_checked": "2027-01-02",
+    "official_url_dead": "https://www.traegerwoodpelletsettlement.com/",
+    "dead_reason": null
+  },
+  {
+    "id": "catch-generac-pwrcell-solar-power-systems-class-action-settlement",
+    "case_name": "Generac PWRcell solar power systems class action settlement",
+    "short_name": "Generac PWRcell solar power systems class action settlement",
+    "defendant": "Generac PWRcell solar power systems",
+    "amount": null,
+    "category": "Product Liability",
+    "record_type": "Settlement",
+    "year": null,
+    "status": "Settlement",
+    "court": null,
+    "court_full": null,
+    "judge": null,
+    "case_number": null,
+    "class_size": null,
+    "fee_award": null,
+    "counsel": null,
+    "description": "Certain SnapRS components in Generac PWRcell solar systems were defective, causing overheating, failures, and reduced system performance. Generac agreed to a settlement to resolve claims without admitting wrongdoing. Eligible owners may receive cash payments and possible additional compensation for documented energy losses or repair costs.",
+    "source": "Catch",
+    "source_url": "https://www.choosecatch.com/settlements/generac-pwrcell-solar-power-systems-class-action-settlement",
+    "date_added": "2027-01-02",
+    "enriched_at": "2027-01-02",
+    "amount_src": null,
+    "enrich_ver": "4",
+    "dead": null,
+    "claim_deadline": "2026-08-24",
+    "official_url": "https://www.generacsnapsettlement.com/",
+    "documents": [
+      {
+        "label": "Class Notice (Long Form)",
+        "url": "https://www.generacsnapsettlement.com/wp-content/uploads/2026/01/Long-Form-Notice-Final-5.11.2026.pdf"
+      },
+      {
+        "label": "Class Notice (Short Form)",
+        "url": "https://www.generacsnapsettlement.com/wp-content/uploads/2026/01/Short-Form-Notice-Final-5.11.2026.pdf"
+      },
+      {
+        "label": "Explanation of SnapRS Related PWRcell Error Codes and Recommended Acti",
+        "url": "https://www.generacsnapsettlement.com/wp-content/uploads/2026/02/Explanation-of-SnapRS-Related-PWRcell-Error-Codes-And-Recommended-Actions.pdf"
+      },
+      {
+        "label": "Mail-In Claim Form",
+        "url": "https://www.generacsnapsettlement.com/wp-content/uploads/2026/01/Claim-Form-Final-5.11.2026.pdf"
+      },
+      {
+        "label": "Settlement Agreement",
+        "url": "https://www.generacsnapsettlement.com/wp-content/uploads/2026/01/Exhibit-3-Settlement-Agreement-and-Class-Notice-Documents.pdf"
+      },
+      {
+        "label": "Consolidated Class Action Complaint",
+        "url": "https://www.generacsnapsettlement.com/wp-content/uploads/2026/02/US_DIS_WIED_2_23md3078_d40483783e15939_COMPLAINT_Consolidated_Class_Action_Complaint_with.pdf"
+      }
+    ],
+    "links_checked": "2027-01-02",
+    "official_url_dead": null,
+    "dead_reason": null
+  },
+  {
+    "id": "rg/2-eboni-l-washington-v-navy-federal-credit-union",
+    "case_name": "Eboni L. Washington v. Navy Federal Credit Union",
+    "short_name": "Eboni L. Washington v. Navy Federal Credit Union",
+    "defendant": "Navy Federal Credit Union",
+    "amount": null,
+    "category": "Consumer Protection",
+    "record_type": "Settlement",
+    "year": null,
+    "status": "Settlement",
+    "court": "Superior Court of the District of Columbia",
+    "court_full": "Superior Court of the District of Columbia",
+    "judge": null,
+    "case_number": "2019 CA 005735 B",
+    "class_size": null,
+    "fee_award": null,
+    "counsel": null,
+    "description": "Class-action settlement administered by RG/2 Claims (status: Closed). Open the source link for claim details.",
+    "source": "RG/2 Claims",
+    "source_url": "https://www.rg2claims.com/cases.html",
+    "date_added": "2027-01-02",
+    "enriched_at": "2027-01-02",
+    "amount_src": null,
+    "enrich_ver": "4",
+    "dead": null,
+    "claim_deadline": null,
+    "official_url": null,
+    "documents": null,
+    "links_checked": "2027-01-02",
     "official_url_dead": null,
     "dead_reason": null
   }
